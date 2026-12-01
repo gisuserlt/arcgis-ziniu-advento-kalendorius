@@ -3,7 +3,7 @@
   "version": "0.1",
   "generatedAt": "2026-12-01T10:36:49.347Z",
   "title": "ArcGIS žinių advento kalendorius",
-  "authMode": "public",
+  "authMode": "oauth",
   "entry": "index.html",
   "sourceAppPath": "outputs/apps/2026-12-01T10-36-49-fd0cf1d9-638a-4346-a480-6eecb70faa8a/index.html",
   "files": {
@@ -11,5 +11,8 @@
     "map": "map.json",
     "runtime": "app.js",
     "auth": "standalone-auth.js"
-  }
+  },
+  "portalUrl": "https://hb.maps.arcgis.com",
+  "appId": "2Qu5LaG4ZmmgFuTX",
+  "deploymentUrl": "https://gisuserlt.github.io/arcgis-ziniu-advento-kalendorius/"
 }
