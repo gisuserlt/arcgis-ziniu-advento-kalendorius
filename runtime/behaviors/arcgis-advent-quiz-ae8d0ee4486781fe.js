@@ -194,7 +194,7 @@ export default async function install(app) {
  const finalFooter=el('div',null,'dialog-footer');const finalBack=el('calcite-button','Grįžti į kalendorių');finalBack.appearance='outline';finalBack.id='quiz-final-back';const finalCheck=el('calcite-button','Tikrinti atsakymą');finalCheck.id='quiz-final-check';finalFooter.append(finalBack,finalCheck);
  finalDialog.append(finalHeading,finalHelp,finalLabel,finalFeedback,finalFooter);
  const checkFinal=()=>{const value=normalizeCity(finalInput.value);finalFeedback.textContent=!value?'Įrašyk galutinį žodį.':value===normalizeCity(app.config.finalWord)?'Teisingai! '+app.config.finalExplanation:'Dar ne tas žodis. Pabandyk kitaip sudėlioti surinktas raides.';};
- reset.setAttribute('href','https://arcg.is/1jfbu01'); reset.setAttribute('target','_blank'); reset.setAttribute('rel','noopener noreferrer');on(finalCheck,'click',checkFinal);on(finalInput,'keydown',e=>{if(e.key==='Enter'){e.preventDefault();checkFinal();}});on(finalBack,'click',()=>{finalDialog.close();reset.focus();});
+ on(finalCheck,'click',checkFinal);on(finalInput,'keydown',e=>{if(e.key==='Enter'){e.preventDefault();checkFinal();}});on(finalBack,'click',()=>{finalDialog.close();reset.focus();});
  app.onCleanup(()=>{if(finalDialog.open)finalDialog.close();});
  root.append(intro,board,bottom,dialog,finalDialog);mount.replaceChildren(style,root);update();
  app.onCleanup(()=>{listeners.forEach(fn=>fn());if(dialog.open)dialog.close();mount.replaceChildren();});
