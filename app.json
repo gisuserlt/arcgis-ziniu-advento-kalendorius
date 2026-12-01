@@ -1,0 +1,372 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-01T10:36:49.348Z",
+  "item": {
+    "title": "ArcGIS žinių advento kalendorius"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "presentation",
+    "showHeader": true,
+    "theme": {
+      "mode": "light",
+      "accent": "default",
+      "overrides": {
+        "light": {
+          "background": "#e5f1f8",
+          "surface": "#f5faff",
+          "surfaceRaised": "#ffffff",
+          "foreground": "#173e49",
+          "foregroundMuted": "#4c6d78",
+          "border": "#c3dce7",
+          "accent": "#00646a",
+          "accentHover": "#004f55",
+          "accentActive": "#003e43",
+          "accentLabel": "#ffffff",
+          "chrome": "#e5f1f8",
+          "chromeText": "#173e49",
+          "chromeAccent": "#00646a"
+        },
+        "typography": {
+          "titleSize": 32,
+          "titleWeight": 700
+        },
+        "spacing": {
+          "gap": 16,
+          "padding": 24
+        },
+        "radius": 14,
+        "chart": {
+          "light": [
+            "#a9bfbc",
+            "#e3d4c2",
+            "#f8f8f0",
+            "#759b98",
+            "#365b57",
+            "#b85440",
+            "#d3ae72",
+            "#fdfbf4"
+          ],
+          "dark": [
+            "#a9bfbc",
+            "#e3d4c2",
+            "#f8f8f0",
+            "#759b98",
+            "#365b57",
+            "#b85440",
+            "#d3ae72",
+            "#fdfbf4"
+          ]
+        }
+      }
+    },
+    "layout": {
+      "right": {
+        "hidden": false,
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "quiz-calendar"
+          }
+        ]
+      }
+    },
+    "layoutMode": "page",
+    "page": {
+      "maxWidth": 1080,
+      "sections": [
+        {
+          "id": "calendar",
+          "items": [
+            {
+              "type": "block",
+              "blockId": "quiz-calendar",
+              "span": 12,
+              "rowSpan": 1,
+              "surface": "plain",
+              "showTitle": false
+            }
+          ]
+        },
+        {
+          "id": "explore",
+          "title": "Tyrinėk žemėlapį",
+          "items": [
+            {
+              "type": "map",
+              "span": 12,
+              "rowSpan": 1,
+              "height": 260
+            }
+          ]
+        }
+      ]
+    },
+    "widgets": [
+      {
+        "id": "default-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "elementStyles": [
+      {
+        "id": "hide-map-section",
+        "selector": "[data-page-section=\"explore\"]",
+        "declarations": {
+          "display": "none"
+        }
+      },
+      {
+        "id": "center-quiz-question",
+        "selector": "#quiz-question",
+        "declarations": {
+          "text-align": "center",
+          "position": "relative",
+          "top": "-10px"
+        }
+      },
+      {
+        "id": "calendar-title-handwritten",
+        "selector": "#app-title",
+        "declarations": {
+          "font-family": "\"Avenir Next\", \"Segoe UI\", system-ui, -apple-system, sans-serif",
+          "font-style": "normal",
+          "font-weight": "600",
+          "text-align": "center",
+          "width": "100%",
+          "letter-spacing": "0.05em"
+        }
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "arcgis-advent-quiz",
+        "bundlePath": "./runtime/behaviors/arcgis-advent-quiz-a10626c5d872e80b.js",
+        "sourceSha256": "a10626c5d872e80b864367f65a486ce8aa744f9784e13a588cfba307f10f2b31",
+        "modulePaths": [],
+        "config": {
+          "questions": [
+            {
+              "topic": "ArcGIS Online",
+              "question": "Kam skirta ArcGIS Online?",
+              "answers": [
+                "Tik nuotraukoms redaguoti",
+                "Kurti, bendrinti ir analizuoti žemėlapius bei geografinius duomenis internete",
+                "Tik tekstiniams dokumentams rašyti",
+                "Tik kompiuterio failams archyvuoti"
+              ],
+              "correct": 1,
+              "explanation": "ArcGIS Online yra debesijos GIS platforma, skirta žemėlapiams kurti, erdviniams duomenims analizuoti ir turiniui bendrinti."
+            },
+            {
+              "topic": "Erdviniai duomenys",
+              "question": "Kokios trys geometrijos dažniausiai naudojamos vektoriniams objektams vaizduoti?",
+              "answers": [
+                "Taškai, linijos ir poligonai",
+                "Pikseliai, kanalai ir kadrai",
+                "Lentelės, skaidrės ir dokumentai",
+                "Spalvos, šriftai ir piktogramos"
+              ],
+              "correct": 0,
+              "explanation": "Taškais vaizduojamos vietos, linijomis – keliai ar upės, o poligonais – teritorijos, pavyzdžiui, sklypai."
+            },
+            {
+              "topic": "ArcGIS Pro",
+              "question": "Kas yra ArcGIS Pro?",
+              "answers": [
+                "Vien tik interneto naršyklė",
+                "Tik mobilioji navigacijos programėlė",
+                "Darbalaukio GIS programa 2D ir 3D duomenims kurti, valdyti ir analizuoti",
+                "Vien tik duomenų saugykla"
+              ],
+              "correct": 2,
+              "explanation": "ArcGIS Pro yra darbalaukio GIS programa, palaikanti kartografiją, erdvinę analizę ir darbą su 2D bei 3D duomenimis."
+            },
+            {
+              "topic": "Žemėlapio sluoksniai",
+              "question": "Kokia pagrindinio žemėlapio (basemap) paskirtis?",
+              "answers": [
+                "Automatiškai ištrinti netikslius duomenis",
+                "Apriboti žemėlapio bendrinimą",
+                "Pakeisti visus darbinius sluoksnius",
+                "Suteikti geografinį kontekstą kitiems žemėlapio sluoksniams"
+              ],
+              "correct": 3,
+              "explanation": "Pagrindinis žemėlapis suteikia orientyrus – gatves, vietovardžius, reljefą ar vaizdus – virš jo rodomiems duomenims."
+            },
+            {
+              "topic": "Erdvinė analizė",
+              "question": "Ką sukuria buferio (Buffer) analizė aplink pasirinktą objektą?",
+              "answers": [
+                "Nurodyto atstumo zoną aplink objektą",
+                "Atsarginę viso projekto kopiją",
+                "Naują naudotojo paskyrą",
+                "Tik objekto tekstinį aprašą"
+              ],
+              "correct": 0,
+              "explanation": "Buferis sukuria zoną nurodytu atstumu nuo taško, linijos ar poligono. Pavyzdžiui, galima išskirti teritoriją 500 metrų atstumu nuo mokyklos."
+            },
+            {
+              "topic": "Atributų lentelė",
+              "question": "Ką paprastai reiškia viena eilutė objektų sluoksnio atributų lentelėje?",
+              "answers": [
+                "Viso žemėlapio spalvų rinkinį",
+                "Vieną objektą ir jo aprašomuosius duomenis",
+                "Visus projekto žemėlapius",
+                "Tik pagrindinio žemėlapio pavadinimą"
+              ],
+              "correct": 1,
+              "explanation": "Viena eilutė paprastai atitinka vieną geografinį objektą. Stulpeliuose saugomos jo savybės, pavyzdžiui, pavadinimas, tipas ar gyventojų skaičius."
+            },
+            {
+              "topic": "Simbolizavimas",
+              "question": "Kaip ArcGIS žemėlapyje aiškiai atskirti mokyklas nuo ligoninių tame pačiame taškų sluoksnyje?",
+              "answers": [
+                "Visiems taškams suteikti tą patį pavadinimą",
+                "Pašalinti objektų koordinates",
+                "Taikyti skirtingus simbolius pagal objekto tipo lauką",
+                "Išjungti visą sluoksnį"
+              ],
+              "correct": 2,
+              "explanation": "Unikalių reikšmių simbolizavimas leidžia skirtingoms kategorijoms priskirti skirtingas spalvas ar simbolius."
+            },
+            {
+              "topic": "Geokodavimas",
+              "question": "Ką reiškia adreso geokodavimas?",
+              "answers": [
+                "Adreso pavertimą geografine vieta žemėlapyje",
+                "Žemėlapio spalvų pakeitimą",
+                "Visų sluoksnių sujungimą į paveikslėlį",
+                "Objektų išrikiavimą pagal pavadinimą"
+              ],
+              "correct": 0,
+              "explanation": "Geokodavimas pagal adresą nustato atitinkamą geografinę vietą, kurią galima pažymėti žemėlapyje."
+            },
+            {
+              "topic": "Rastriniai duomenys",
+              "question": "Iš ko sudarytas rastrinis duomenų rinkinys?",
+              "answers": [
+                "Vien tik gatvių pavadinimų",
+                "Tik linijų ir jų viršūnių",
+                "Vien tik daugiakampių",
+                "Gardelės langelių, turinčių reikšmes"
+              ],
+              "correct": 3,
+              "explanation": "Rastrą sudaro gardelės langeliai, arba pikseliai. Jų reikšmės gali reikšti aukštį, temperatūrą ar vaizdo spalvą."
+            },
+            {
+              "topic": "ArcGIS programėlės",
+              "question": "Kokia pagrindinė ArcGIS StoryMaps paskirtis?",
+              "answers": [
+                "Tik valdyti duomenų bazės slaptažodžius",
+                "Kurti pasakojimus, jungiančius žemėlapius, tekstą ir mediją",
+                "Tik taisyti GPS įrenginius",
+                "Automatiškai pakeisti visų sluoksnių koordinates"
+              ],
+              "correct": 1,
+              "explanation": "ArcGIS StoryMaps leidžia kurti interaktyvius pasakojimus, kuriuose derinami žemėlapiai, tekstas, nuotraukos ir kita medija."
+            }
+          ],
+          "clues": [
+            {
+              "title": "1 miesto mįslė · Dviejų upių susitikimas",
+              "text": "Šiame mieste susitinka Nemunas ir Neris. Tarpukariu jis buvo Lietuvos laikinoji sostinė, o viena žinomiausių jo gatvių – Laisvės alėja. Koks tai miestas?",
+              "city": "Kaunas"
+            },
+            {
+              "title": "2 miesto mįslė · Baltoji rožė",
+              "text": "Šiame mieste galima pasivaikščioti Baltosios rožės pėsčiųjų ir dviračių tiltu. Miestą puošia paminklas „Laisvės angelas“, o poilsiui kviečia Mažasis ir Didysis Dailidės ežerai. Koks tai miestas?",
+              "city": "Alytus"
+            },
+            {
+              "title": "3 miesto mįslė · Dvaras ir sūris",
+              "text": "Šis šiaurės rytų Lietuvos miestas garsėja pieno produktų gamyba. Dvaro rūmuose veikia krašto muziejus, o mieste stovi Šv. apaštalo evangelisto Mato bažnyčia. Miesto vardas prasideda „Rok“. Koks tai miestas?",
+              "city": "Rokiškis"
+            },
+            {
+              "title": "4 miesto mįslė · Jūra be jūros",
+              "text": "Šio vakarų Lietuvos miesto pakraščiu teka Jūra – tačiau tai upė, ne jūra. Miesto pilies kompleksas XIX amžiuje buvo statytas muitinei ir pasienio areštuotiesiems; vėliau jį papildė keturi kampiniai bokštai. Koks tai miestas?",
+              "city": "Tauragė"
+            },
+            {
+              "title": "5 miesto mįslė · Vaismedžio vardas",
+              "text": "Ieškok nedidelio miesto Rokiškio rajone, prie Kriaunos upės ir to paties vardo ežero. Jo pavadinimo pradžia primena vaismedį – obelį, o visą vardą sudaro septynios raidės. Koks tai miestas?",
+              "city": "Obeliai"
+            },
+            {
+              "title": "6 miesto mįslė · Minijos pakrantė",
+              "text": "Šis miestas yra Klaipėdos rajono administracinis centras prie Minijos upės. Kairiajame upės krante stūkso Kalniškės piliakalnis, o mieste veikia upės vardu pavadintas kino teatras. Koks tai miestas?",
+              "city": "Gargždai"
+            },
+            {
+              "title": "7 miesto mįslė · Žemaičio paminklas",
+              "text": "Šiame mieste stovi skulptoriaus Vinco Grybo paminklas „Žemaitis“. Buvusiame kalėjimo pastatų komplekse veikia krašto istorijos muziejus. Miesto pavadinimas prasideda „Ras“. Koks tai miestas?",
+              "city": "Raseiniai"
+            },
+            {
+              "title": "8 miesto mįslė · Akmuo ir medžių lajos",
+              "text": "Maždaug už penkių kilometrų į pietus nuo šio miesto guli Puntukas su Dariaus ir Girėno bareljefu. Netoli akmens įrengtas Medžių lajų takas. Pats miestas įsikūręs prie Šventosios ir Anykštos santakos. Koks tai miestas?",
+              "city": "Anykščiai"
+            },
+            {
+              "title": "9 miesto mįslė · Šešupės miestas",
+              "text": "Šis pietvakarių Lietuvos miestas įsikūręs abipus Šešupės. Jame yra Jono Basanavičiaus aikštė ir marijonų vienuolynas. Miesto pavadinimas prasideda „Marij“. Koks tai miestas?",
+              "city": "Marijampolė"
+            },
+            {
+              "title": "10 miesto mįslė · Be žodžio „Naujoji“",
+              "text": "Šis miestas įsikūręs Dabikinės dešiniajame krante. Jo vardas primena akmenį. Nepainiok su kitu miestu, kurio pavadinimas prasideda žodžiu „Naujoji“ – ten 1962 metais buvo perkeltas rajono centras. Koks tai miestas?",
+              "city": "Akmenė"
+            }
+          ],
+          "finalWord": "KARTOGRAMA",
+          "finalExplanation": "KARTOGRAMA – teminis žemėlapis, kuriame teritorijos nuspalvinamos arba brūkšniuojamos pagal vaizduojamo rodiklio reikšmes."
+        },
+        "mounts": [
+          "quiz-calendar"
+        ],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-01T14:24:49.930Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "fd0cf1d9-638a-4346-a480-6eecb70faa8a",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://hb.maps.arcgis.com",
+      "mapId": "output-d8f8b4e7-8dac-40be-8ad3-dfda6cd1d519",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-01T10:36:49.347Z"
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": []
+  }
+}
