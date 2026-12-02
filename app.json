@@ -96,13 +96,13 @@
         },
         {
           "id": "explore",
-          "title": "Tyrinėk žemėlapį",
+          "title": "NOVA",
           "items": [
             {
               "type": "map",
               "span": 12,
               "rowSpan": 1,
-              "height": 260
+              "height": 480
             }
           ]
         }
@@ -131,13 +131,6 @@
     "interactions": [],
     "elementStyles": [
       {
-        "id": "hide-map-section",
-        "selector": "[data-page-section=\"explore\"]",
-        "declarations": {
-          "display": "none"
-        }
-      },
-      {
         "id": "center-quiz-question",
         "selector": "#quiz-question",
         "declarations": {
@@ -157,13 +150,27 @@
           "width": "100%",
           "letter-spacing": "0.05em"
         }
+      },
+      {
+        "id": "hide-map-section",
+        "selector": "[data-page-section=\"explore\"]",
+        "declarations": {
+          "display": "none"
+        }
+      },
+      {
+        "id": "quiz-feedback-red",
+        "selector": "#quiz-feedback",
+        "declarations": {
+          "color": "#b42318"
+        }
       }
     ],
     "behaviors": [
       {
         "id": "arcgis-advent-quiz",
-        "bundlePath": "./runtime/behaviors/arcgis-advent-quiz-ae8d0ee4486781fe.js",
-        "sourceSha256": "ae8d0ee4486781fee86507c1999dcefc9005bb50af76b465f5175e57f272e9d2",
+        "bundlePath": "./runtime/behaviors/arcgis-advent-quiz-8d7f86336d73797b.js",
+        "sourceSha256": "8d7f86336d73797b18a73a978a778f584c115adcd61abdccc7cc31857e4a99dc",
         "modulePaths": [],
         "config": {
           "questions": [
@@ -205,7 +212,7 @@
             },
             {
               "topic": "Žemėlapio sluoksniai",
-              "question": "Kokia pagrindinio žemėlapio (basemap) paskirtis?",
+              "question": "Kokia pagrindo žemėlapio paskirtis?",
               "answers": [
                 "Automatiškai ištrinti netikslius duomenis",
                 "Apriboti žemėlapio bendrinimą",
@@ -348,7 +355,7 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-01T14:55:16.610Z"
+        "installedAt": "2026-12-02T09:13:30.302Z"
       }
     ]
   },
@@ -361,12 +368,19 @@
       "mapId": "output-d8f8b4e7-8dac-40be-8ad3-dfda6cd1d519",
       "mapName": "New Conversation",
       "viewMode": "2d",
-      "capturedAt": "2026-12-01T10:36:49.347Z"
+      "capturedAt": "2026-12-02T07:58:48.849Z",
+      "sourceItem": {
+        "itemId": "7a957a7b96b74a65898c76dc4f9a4651",
+        "portalUrl": "https://hb.maps.arcgis.com"
+      }
     },
     "sourceSelection": {
       "mode": "all"
     },
     "unsupportedLayers": [],
-    "degradedFeatures": []
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 7a957a7b96b74a65898c76dc4f9a4651 at https://hb.maps.arcgis.com/sharing/rest."
+    ]
   }
 }

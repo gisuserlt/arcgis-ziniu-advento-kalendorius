@@ -25,9 +25,24 @@
   "authoringApp": "ArcGIS API for JavaScript",
   "authoringAppVersion": "5.1",
   "spatialReference": {
-    "latestWkid": 3857,
-    "wkid": 102100
+    "latestWkid": 3346,
+    "wkid": 2600
   },
   "timeZone": "system",
-  "version": "2.37"
+  "version": "2.37",
+  "initialState": {
+    "viewpoint": {
+      "rotation": 0.9946329431777017,
+      "targetGeometry": {
+        "spatialReference": {
+          "latestWkid": 3346,
+          "wkid": 2600
+        },
+        "xmin": 579447.8206819905,
+        "ymin": 6061759.538698277,
+        "xmax": 582141.2844022514,
+        "ymax": 6063450.22957966
+      }
+    }
+  }
 }
