@@ -1,8 +1,7 @@
 export default async function install(app){
 const mount=app.getMount('quiz-calendar'),questions=app.config.questions,order=[8,1,5,4,9,2,7,0,6,3];const clues=order.map((k,i)=>({...app.config.clues[k],title:app.config.clues[k].title.replace(/^\d+/,String(i+1))}));app.assert(questions.length===10&&clues.map(c=>c.city[0]).sort().join('')===[...app.config.finalWord].sort().join(''),'Netinkamas mįslių rinkinys');let active=0;const chosen=Array(10).fill(null),citySolved=Array(10).fill(false),draft=Array(10).fill(''),clean=[];
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text)n.textContent=text;if(cls)n.className=cls;return n;};const on=(n,e,f)=>{n.addEventListener(e,f);clean.push(()=>n.removeEventListener(e,f));};const solved=i=>chosen[i]===questions[i].correct;const norm=s=>String(s||'').trim().toLocaleLowerCase('lt').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ');
-const dateFormat=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Vilnius',year:'numeric',month:'2-digit',day:'2-digit'});
-const available=i=>{const parts=Object.fromEntries(dateFormat.formatToParts(new Date()).map(p=>[p.type,p.value]));return i===0&&parts.year==='2026'&&parts.month==='12'&&parts.day==='02';};
+const available=()=>true;
 const style=el('style');style.textContent=`
 #advent-quiz{color:var(--app-text);padding:4px 0 24px;}
 #advent-quiz .intro{margin:0 0 20px;font-size:17px;color:var(--app-text-muted);text-align:center;}
@@ -53,6 +52,6 @@ if(i===0){path('M22 166 Q57 62 80 57 Q92 42 105 67 L141 156Z',c(4),'none');path(
 }else if(i===9){path('M20 181 Q111 121 201 181 V192 H20Z',c(4),c(5),1.5);path('M37 184 Q110 147 184 184 M80 156 L69 190 M138 157 L151 190','none',c(8),1);path('M82 95 L126 69 L149 107 L105 133Z',c(7),c(5),2);path('M82 95 L105 133 L109 109 L126 69Z',c(2),c(8),1);path('M79 84 L43 63 L23 97 L62 120Z',c(4),c(5),2);path('M147 104 L181 121 L199 89 L164 68Z',c(4),c(5),2);path('M32 81 L70 103 M39 68 L58 112 M52 72 L69 98 M155 90 L188 109 M171 74 L153 108 M185 81 L167 115','none',c(8),1);path('M103 135 L109 145 M96 145 Q110 157 126 143','none',c(6),3);path('M100 153 Q111 163 123 153','none',c(6),1.5);snow(67,40,6);snow(174,47,5);circle(144,42,3,c(8));}return svg;}
 const tiles=[];const areas=['one','two','three','four','five','six','seven','eight','nine','ten'];questions.forEach((q,i)=>{const tile=el('calcite-button',null,'door');tile.dataset.question=String(i);tile.style.gridArea=areas[i];tile.style.setProperty('--door-color',`var(--app-series-${[1,2,3,4,2,3,4,2,1,3][i]})`);tile.setAttribute('aria-label',`${i+1} langelis. Atverti klausimą`);const content=el('span',null,'door-content'),label=el('span');label.append(el('span',String(i+1),'number'),el('span','Atverti klausimą','door-status'));content.append(label,illustration(i));tile.append(content);board.append(tile);tiles.push(tile);on(tile,'click',()=>{active=i;render();dialog.showModal();});});
 const dismiss=()=>{dialog.close();tiles[active].focus();};on(back,'click',dismiss);on(dialog,'click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dismiss();}});
-const dateTimer=setInterval(()=>{if(dialog.open&&!available(active))render();},1000);clean.push(()=>clearInterval(dateTimer));
+
 root.append(intro,board,dialog);mount.replaceChildren(style,root);app.onCleanup(()=>{clean.forEach(f=>f());if(dialog.open)dialog.close();mount.replaceChildren();});
 }

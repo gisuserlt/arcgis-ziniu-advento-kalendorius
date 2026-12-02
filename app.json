@@ -169,8 +169,8 @@
     "behaviors": [
       {
         "id": "arcgis-advent-quiz",
-        "bundlePath": "./runtime/behaviors/arcgis-advent-quiz-d56b97053964b5c6.js",
-        "sourceSha256": "d56b97053964b5c6143ee200dd30045a36053e935bd87a2c81c5eeee16b218d0",
+        "bundlePath": "./runtime/behaviors/arcgis-advent-quiz-2b44b550a8cce8fb.js",
+        "sourceSha256": "2b44b550a8cce8fb37445abfd1039c2bb7ac361dbe996b502d91cbd088b52dc7",
         "modulePaths": [],
         "config": {
           "questions": [
@@ -355,7 +355,7 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-02T11:43:45.592Z"
+        "installedAt": "2026-12-02T12:04:16.562Z"
       }
     ]
   },
