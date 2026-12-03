@@ -169,8 +169,8 @@
     "behaviors": [
       {
         "id": "arcgis-advent-quiz",
-        "bundlePath": "./runtime/behaviors/arcgis-advent-quiz-2b44b550a8cce8fb.js",
-        "sourceSha256": "2b44b550a8cce8fb37445abfd1039c2bb7ac361dbe996b502d91cbd088b52dc7",
+        "bundlePath": "./runtime/behaviors/arcgis-advent-quiz-f96c322d2eca85f1.js",
+        "sourceSha256": "f96c322d2eca85f1b0b00d04e8a59558a8ee7dc8207d4d3b61860008676ec890",
         "modulePaths": [],
         "config": {
           "questions": [
@@ -346,16 +346,14 @@
               "text": "Šis miestas įsikūręs Dabikinės dešiniajame krante. Jo vardas primena akmenį. Nepainiok su kitu miestu, kurio pavadinimas prasideda žodžiu „Naujoji“ – ten 1962 metais buvo perkeltas rajono centras. Koks tai miestas?",
               "city": "Akmenė"
             }
-          ],
-          "finalWord": "KARTOGRAMA",
-          "finalExplanation": "KARTOGRAMA – teminis žemėlapis, kuriame teritorijos nuspalvinamos arba brūkšniuojamos pagal vaizduojamo rodiklio reikšmes."
+          ]
         },
         "mounts": [
           "quiz-calendar"
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-02T12:04:16.562Z"
+        "installedAt": "2026-12-03T10:15:19.293Z"
       }
     ]
   },
