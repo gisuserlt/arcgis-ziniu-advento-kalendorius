@@ -23,13 +23,13 @@
     "title": "Topographic"
   },
   "authoringApp": "ArcGIS API for JavaScript",
-  "authoringAppVersion": "5.1",
+  "authoringAppVersion": "5.2",
   "spatialReference": {
     "latestWkid": 3346,
     "wkid": 2600
   },
   "timeZone": "system",
-  "version": "2.37",
+  "version": "2.38",
   "initialState": {
     "viewpoint": {
       "rotation": 0.9946329431777017,

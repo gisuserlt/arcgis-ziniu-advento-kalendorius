@@ -1,6 +1,6 @@
 {
   "kind": "arcgis-nova-deployable-app",
-  "version": "0.1",
+  "version": "0.2",
   "generatedAt": "2026-12-02T07:58:48.849Z",
   "title": "ArcGIS žinių advento kalendorius",
   "authMode": "public",
@@ -9,7 +9,12 @@
   "files": {
     "app": "app.json",
     "map": "map.json",
-    "runtime": "app.js",
-    "auth": "standalone-auth.js"
+    "runtime": "runtime/runtime.js",
+    "auth": "runtime/auth.js"
+  },
+  "sourceWorkspace": true,
+  "runtime": {
+    "build": "5db666219fbe5faeb2b43e48e1b09912da7300c45db314024eefbd61fe3694e9",
+    "sdkVersion": "5.2.4"
   }
 }
