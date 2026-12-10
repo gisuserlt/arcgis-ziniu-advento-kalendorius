@@ -84,7 +84,7 @@
       {
         "id": "arcgis-advent-quiz",
         "bundlePath": "./src/behaviors/arcgis-advent-quiz.js",
-        "sourceSha256": "3196b8723779a163b20a7609f2336eda5eb36a870b66b1cfb68763e1e6780660",
+        "sourceSha256": "d0875e6b7c67eb51145dd70997f13cefdbdb54bfe661c72224fe6c9a30fe0107",
         "modulePaths": [],
         "config": {
           "questions": [
@@ -267,7 +267,7 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-10T06:29:45.775Z"
+        "installedAt": "2026-12-10T08:08:29.373Z"
       }
     ]
   },
@@ -294,7 +294,7 @@
       "design/DESIGN.md": "bbaaf19016926ec133dd0bf907190ded9b9434cc1f8a961a388259c0553af7b2",
       "design/manifest.json": "78624b9dacf3d0e584b383c05295b6d48a343ffb033b560360a29c0fed6a8e24",
       "design/tokens.json": "8bec5f6ad4f926d0e38c16c6d767c28a510f9bdcc8c72cd17f5adf800a000968",
-      "src/behaviors/arcgis-advent-quiz.js": "d431ab561374fb771ddef75f6dba5e3c1ae64412b9ed1d22f9a95b67c406476a",
+      "src/behaviors/arcgis-advent-quiz.js": "1cc48756698c9e2b4366c479a25393561240e1ab99c55e36fa10d13fbb06ae82",
       "src/styles/app.css": "ad59bc786f0ca64d5cff9e49843817c85143d852d9b03130e026f74c664f1218"
     },
     "ownedGraphicsLayerIds": [],
