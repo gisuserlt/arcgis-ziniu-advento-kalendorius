@@ -84,7 +84,7 @@
       {
         "id": "arcgis-advent-quiz",
         "bundlePath": "./src/behaviors/arcgis-advent-quiz.js",
-        "sourceSha256": "378511ad42741aa9275aa673c63d16b5b5bc255df67b091af120aac2af61c738",
+        "sourceSha256": "27c76de543614407ad31fd8258cda932c3c983b4723a2dbb5be706d4a1c74ea3",
         "modulePaths": [],
         "config": {
           "questions": [
@@ -213,12 +213,12 @@
             {
               "title": "1 miesto mįslė · Dviejų upių susitikimas",
               "text": "Šiame mieste susitinka Nemunas ir Neris. Tarpukariu jis buvo Lietuvos laikinoji sostinė, o viena žinomiausių jo gatvių – Laisvės alėja. Koks tai miestas?",
-                         "city": "Kaunas"
+              "city": "Kaunas"
             },
             {
               "title": "2 miesto mįslė · Baltoji rožė",
               "text": "Šiame mieste galima pasivaikščioti Baltosios rožės pėsčiųjų ir dviračių tiltu. Miestą puošia paminklas „Laisvės angelas“, o poilsiui kviečia Mažasis ir Didysis Dailidės ežerai. Koks tai miestas?",
-                      "city": "Alytus"
+              "city": "Alytus"
             },
             {
               "title": "3 miesto mįslė · Dvaras ir sūris",
@@ -267,7 +267,7 @@
         ],
         "ownedLayerIds": [],
         "interactions": [],
-        "installedAt": "2026-12-11T05:30:03.073Z"
+        "installedAt": "2026-12-11T08:38:37.741Z"
       }
     ]
   },
@@ -294,7 +294,7 @@
       "design/DESIGN.md": "bbaaf19016926ec133dd0bf907190ded9b9434cc1f8a961a388259c0553af7b2",
       "design/manifest.json": "78624b9dacf3d0e584b383c05295b6d48a343ffb033b560360a29c0fed6a8e24",
       "design/tokens.json": "8bec5f6ad4f926d0e38c16c6d767c28a510f9bdcc8c72cd17f5adf800a000968",
-      "src/behaviors/arcgis-advent-quiz.js": "2133bdb7bc051a08a4f0175739e92006f5da4466011f885a0c06f34e318057de",
+      "src/behaviors/arcgis-advent-quiz.js": "ee5050baadd13f18943405cd454cc8a3e1f2cc836012a7ac3755e36934ad8705",
       "src/styles/app.css": "ad59bc786f0ca64d5cff9e49843817c85143d852d9b03130e026f74c664f1218"
     },
     "ownedGraphicsLayerIds": [],
